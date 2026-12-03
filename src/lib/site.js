@@ -24,40 +24,14 @@ export const urlFor = (lang) => (lang === 'en' ? `${SITE}/` : `${SITE}/${lang}`)
 /** Where the generated PDF for a language lives. */
 export const cvFor = (lang) => `/cv/CV-Pablo-Angelone-${lang.toUpperCase()}.pdf`;
 
-function datePoint(value) {
-  const match = /^(\d{4})(?:-(\d{1,2}))?$/.exec(String(value));
-  return match ? { year: Number(match[1]), month: match[2] ? Number(match[2]) : null } : null;
-}
-
-function datePointLabel(point, ui) {
-  return point.month ? `${ui.months[point.month - 1]} ${point.year}` : String(point.year);
-}
-
-/** Human duration for a job, e.g. "3 yrs". `to` may be "Present". */
-export function duration(from, to, ui) {
-  const start = datePoint(from);
-  const now = new Date();
-  const end = datePoint(to) ?? { year: now.getFullYear(), month: start && start.month ? now.getMonth() + 1 : null };
-
-  if (!start || !start.month || !end.month) {
-    const years = Math.max(1, end.year - (start ? start.year : end.year));
-    return `${years} ${years === 1 ? ui.yr : ui.yrs}`;
-  }
-
-  const months = Math.max(1, (end.year - start.year) * 12 + (end.month - start.month) + 1);
-  const years = Math.floor(months / 12);
-  const rest = months % 12;
-  const parts = [];
-  if (years) parts.push(`${years} ${years === 1 ? ui.yr : ui.yrs}`);
-  if (rest || !years) parts.push(`${rest} ${rest === 1 ? ui.mo : ui.mos}`);
-  return parts.join(' ');
-}
+const yearOf = (value) => {
+  const match = /^(\d{4})/.exec(String(value));
+  return match ? match[1] : null;
+};
 
 /** "2024 — 2025" / "2025 — Present", localised. */
 export function range(from, to, ui) {
-  const start = datePoint(from);
-  const end = datePoint(to);
-  return `${start ? datePointLabel(start, ui) : from} —\u00a0${end ? datePointLabel(end, ui) : ui.present}`;
+  return `${yearOf(from) ?? from} —\u00a0${yearOf(to) ?? ui.present}`;
 }
 
 export const waLink = (text) =>

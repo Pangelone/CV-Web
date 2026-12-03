@@ -1,5 +1,5 @@
 ---
-import { LANGS, CONTENT, shared, duration, range } from '../../lib/site.js';
+import { LANGS, CONTENT, shared, range } from '../../lib/site.js';
 import '../../styles/cv.css';
 
 export function getStaticPaths() {
@@ -79,7 +79,7 @@ const cvVentures = ['orbital', 'hausefy', 'mottorfy', 'companyos', 'blackbox'];
         <article class="cv-job">
           <div class="cv-job__top">
             <span class="cv-job__role">{copy.role} <em>— {copy.domain}</em></span>
-            <span class="cv-job__when">{range(job.from, job.to, ui)} · {duration(job.from, job.to, ui)}</span>
+            <span class="cv-job__when">{range(job.from, job.to, ui)}</span>
           </div>
           <p class="cv-job__where">{job.company} <span>· {job.location}</span></p>
           <ul class="cv-list">

@@ -1,7 +1,7 @@
 ---
 import SectionHead from './SectionHead.astro';
 import Icon from './Icon.astro';
-import { CONTENT, shared, duration, range } from '../lib/site.js';
+import { CONTENT, shared, range } from '../lib/site.js';
 
 const { lang } = Astro.props;
 const t = CONTENT[lang];
@@ -19,7 +19,6 @@ const ui = t.ui;
             <article class="card tl-card">
               <div class="tl-card__meta">
                 <span class="tl-card__dates">{range(job.from, job.to, ui)}</span>
-                <span class="tl-card__duration">{duration(job.from, job.to, ui)}</span>
                 <span class="tl-card__company">{job.company}</span>
                 <span class="tl-card__location">{job.location}</span>
               </div>
@@ -64,7 +63,6 @@ const ui = t.ui;
                   <article class="card tl-card">
                     <div class="tl-card__meta">
                       <span class="tl-card__dates">{range(job.from, job.to, ui)}</span>
-                      <span class="tl-card__duration">{duration(job.from, job.to, ui)}</span>
                       <span class="tl-card__company">{job.company}</span>
                       <span class="tl-card__location">{job.location}</span>
                     </div>
