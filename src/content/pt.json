@@ -41,6 +41,22 @@
     "personalRnD": "P&D próprio",
     "yr": "ano",
     "yrs": "anos",
+    "mo": "mês",
+    "mos": "meses",
+    "months": [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr",
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago",
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+    ],
     "present": "Atual",
     "liveTrial": "Em produção · teste grátis"
   },

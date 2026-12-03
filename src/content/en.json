@@ -41,6 +41,22 @@
     "personalRnD": "Personal R&D",
     "yr": "yr",
     "yrs": "yrs",
+    "mo": "mo",
+    "mos": "mos",
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
     "present": "Present",
     "liveTrial": "Live · free trial"
   },
