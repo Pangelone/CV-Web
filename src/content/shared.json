@@ -18,7 +18,7 @@
       "id": "spyrosoft",
       "company": "Spyrosoft — Syncta",
       "location": "Remote",
-      "from": "2025",
+      "from": "2025-01",
       "to": "Present",
       "stack": [
         "Ruby on Rails",
@@ -39,8 +39,8 @@
       "id": "hst",
       "company": "HST Health",
       "location": "Remote",
-      "from": "2024",
-      "to": "2024",
+      "from": "2024-01",
+      "to": "2024-12",
       "stack": [
         "Ruby on Rails",
         "PostgreSQL",
@@ -59,8 +59,8 @@
       "id": "kin",
       "company": "Zoolatech — Kin Insurance",
       "location": "Remote",
-      "from": "2023",
-      "to": "2024",
+      "from": "2022-08",
+      "to": "2023-07",
       "stack": [
         "Ruby on Rails",
         "ActiveRecord",
@@ -78,8 +78,8 @@
       "id": "shipit",
       "company": "Shipit",
       "location": "Remote",
-      "from": "2022",
-      "to": "2023",
+      "from": "2022-01",
+      "to": "2022-08",
       "stack": [
         "Ruby on Rails",
         "REST APIs",
@@ -95,8 +95,8 @@
       "id": "startnode",
       "company": "StartNode",
       "location": "Remote",
-      "from": "2019",
-      "to": "2022",
+      "from": "2019-01",
+      "to": "2022-01",
       "stack": [
         "Ruby on Rails",
         "REST APIs",
@@ -114,22 +114,22 @@
       "id": "attpm",
       "company": "AT&T — DIRECTV S.A.",
       "location": "Buenos Aires, Argentina",
-      "from": "2016",
-      "to": "2019"
+      "from": "2016-01",
+      "to": "2019-01"
     },
     {
       "id": "attquality",
       "company": "AT&T — DIRECTV S.A.",
       "location": "Buenos Aires, Argentina",
-      "from": "2013",
-      "to": "2016"
+      "from": "2013-01",
+      "to": "2016-01"
     },
     {
       "id": "concord",
       "company": "Concord S.R.L.",
       "location": "Buenos Aires, Argentina",
-      "from": "2012",
-      "to": "2013"
+      "from": "2012-01",
+      "to": "2013-01"
     },
     {
       "id": "santander",
